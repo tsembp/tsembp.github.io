@@ -83,11 +83,9 @@
 
   .skills-grid { grid-template-columns: repeat(3, 1fr); }
 
-  .projects-grid { grid-template-columns: 1fr 1fr; gap: 0.75rem; }
+  .projects-header { flex-direction: column; align-items: flex-start; gap: 1rem; margin-bottom: 2rem; }
+  .projects-grid { grid-template-columns: 1fr; }
 
-  .project-card-image { height: 140px; }
-  .project-card-content { padding: 0.9rem 1rem; }
-  .project-card-content h3 { font-size: 0.85rem; }
 
   .modal-content { margin: 20px; padding: 1.75rem; }
   .modal-content h3 { font-size: 1.2rem; }
@@ -113,7 +111,6 @@
    ========================================= */
 @media screen and (max-width: 400px) {
   .hero-name { font-size: 1.9rem; }
-  .projects-grid { grid-template-columns: 1fr; }
   .skills-grid { grid-template-columns: repeat(3, 1fr); }
   .section-title { font-size: 1.8rem; }
 }

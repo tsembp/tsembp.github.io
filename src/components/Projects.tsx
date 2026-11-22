@@ -154,14 +154,35 @@ const projectsData: Record<ProjectId, ProjectData> = {
 };
 
 const projectCards = [
-  { id: 'stekki' as ProjectId, image: assetUrl('assets/projects/previews/stekki.png'), title: 'Stekki', subtitle: 'Nov 2026 – Present' },
-  { id: 'riflGo' as ProjectId, image: assetUrl('assets/projects/previews/rifl-go.svg'), title: 'Exactly-Once RPC Layer (RIFL-Go)', subtitle: 'Oct - Nov 2026' },
-  { id: 'quantLabs' as ProjectId, image: assetUrl('assets/projects/previews/quantlabs.svg'), title: 'Quant Labs', subtitle: 'In progress' },
-  { id: 'osrh' as ProjectId, image: assetUrl('assets/projects/previews/osrh.png'), title: 'One-Stop Ride-Hail (OSRH)', subtitle: 'October - November 2025' },
-  { id: 'studai' as ProjectId, image: assetUrl('assets/projects/previews/studai.png'), title: 'AI Study Mate — stud(ai)', subtitle: 'May 2025' },
-  { id: 'wgDiscordBot' as ProjectId, image: assetUrl('assets/projects/previews/wgdiscordbot.png'), title: 'WG Task Notifier Bot', subtitle: 'April 2025' },
-  { id: 'jobApplicationTracker' as ProjectId, image: assetUrl('assets/projects/previews/jobapplicationtracker.png'), title: 'Job Application Tracker', subtitle: 'January 2025' },
-  { id: 'others' as ProjectId, image: assetUrl('assets/projects/previews/newsfeed.png'), title: 'Other Projects', subtitle: 'various' },
+  {
+    id: 'stekki' as ProjectId,
+    image: assetUrl('assets/projects/previews/stekki-wallet.png'),
+    title: 'Stekki',
+    summary: 'Multi-tenant digital loyalty platform for local businesses',
+    tags: ['Go', 'PostgreSQL', 'Next.js', 'APNs'],
+  },
+  {
+    id: 'riflGo' as ProjectId,
+    image: assetUrl('assets/projects/previews/rifl-go.png'),
+    title: 'RIFL-Go',
+    summary: 'Exactly-once RPC layer that survives server crashes',
+    tags: ['Go', 'bbolt', 'CloudLab', 'Distributed Systems'],
+  },
+  {
+    id: 'quantLabs' as ProjectId,
+    image: assetUrl('assets/projects/previews/quantlabs.svg'),
+    title: 'Quant Labs',
+    summary: 'Limit order book and market microstructure simulator',
+    tags: ['Python', 'Algorithms', 'Market Microstructure'],
+  },
+  {
+    id: 'osrh' as ProjectId,
+    image: assetUrl('assets/projects/previews/osrh.png'),
+    title: 'One-Stop Ride-Hail',
+    imagePosition: 'top',
+    summary: 'Relational database and web app for ride-hailing',
+    tags: ['SQL Server', 'T-SQL', 'Flask', 'React'],
+  },
 ];
 
 const Projects = () => {
@@ -195,22 +216,33 @@ const Projects = () => {
   return (
     <section id="projects">
       <div className="inner">
-        <p className="section-label">projects</p>
-        <h2 className="section-title">Things I've Built</h2>
+        <div className="projects-header">
+          <div>
+            <p className="section-label">projects</p>
+            <h2 className="section-title">Featured Work</h2>
+          </div>
+          <p className="projects-intro">
+            Click a project to open a detail view with screenshots, context, stack, and source links.
+          </p>
+        </div>
 
         <div className="projects-grid">
-          {projectCards.map(({ id, image, title, subtitle }) => (
+          {projectCards.map(({ id, image, imagePosition, title, summary, tags }) => (
             <div className="project-card" key={id} onClick={() => setModalProject(id)}>
               <div className="project-card-image">
-                <img src={image} alt={title} />
-                <div className="project-overlay">
-                  <i className="fas fa-eye"></i>
-                  <span>View Project</span>
-                </div>
+                <img src={image} alt={title} style={imagePosition ? { objectPosition: imagePosition } : undefined} />
               </div>
               <div className="project-card-content">
-                <h3>{title}</h3>
-                <p>{subtitle}</p>
+                <div className="project-card-top">
+                  <h3>{title}</h3>
+                  <span className="project-card-arrow" aria-hidden="true">
+                    <i className="fas fa-up-right-and-down-left-from-center"></i>
+                  </span>
+                </div>
+                <p>{summary}</p>
+                <div className="project-card-tags">
+                  {tags.map(tag => <span className="tech-tag" key={tag}>{tag}</span>)}
+                </div>
               </div>
             </div>
           ))}
