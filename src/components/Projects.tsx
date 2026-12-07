@@ -1,7 +1,7 @@
 import { useState, useEffect, useCallback } from 'react';
 import { assetUrl } from '../utils/asset'
 
-type ProjectId = 'stekki' | 'riflGo' | 'studai' | 'wgDiscordBot' | 'jobApplicationTracker' | 'osrh' | 'quantLabs' | 'others';
+type ProjectId = 'entoli' | 'stekki' | 'riflGo' | 'studai' | 'wgDiscordBot' | 'jobApplicationTracker' | 'osrh' | 'quantLabs' | 'others';
 
 interface ProjectData {
   title: string;
@@ -16,6 +16,24 @@ interface ProjectData {
 }
 
 const projectsData: Record<ProjectId, ProjectData> = {
+  entoli: {
+    title: 'Entoli',
+    date: 'Nov 2026',
+    description: 'A payment safety layer between an AI assistant and a bank transfer, built with team TestoBugs at the Bank of Cyprus Fintech Hackathon 7.0, where we won 2nd place. The AI can only propose supplier payments; fixed rules check each one and the owner approves once at Bank of Cyprus.',
+    gallery: [
+      assetUrl('assets/projects/gallery/entoli/1.png'),
+      assetUrl('assets/projects/gallery/entoli/2.png'),
+      assetUrl('assets/projects/gallery/entoli/3.png'),
+    ],
+    bullets: [
+      { label: 'Invoice as untrusted input', text: 'Reads invoice PDFs itself and flags hidden or faint text and active content, so instructions aimed at the AI never reach it.' },
+      { label: 'Deterministic checks', text: 'No language model in the decision: changed bank accounts, new payees, a shared scam list, duplicates, unusual amounts and per-AI limits produce a Ready, Hold or Block verdict with plain reasons.' },
+      { label: 'Bank of Cyprus PSD2 sandbox', text: 'Payment initiation, OAuth authorisation and execution through a FastAPI gateway, with one-time approval links so only a person can approve.' },
+      { label: 'MCP server and cards', text: 'Any MCP-capable AI can connect; MCP Apps cards show the evidence inside the chat. Covered by 186 automated tests.' },
+    ],
+    links: [{ label: 'github', url: 'https://github.com/tsembp/testobugs-boc-7' }],
+    tags: ['Python', 'FastAPI', 'MCP', 'React', 'PSD2'],
+  },
   stekki: {
     title: 'Stekki',
     date: 'Nov 2026 – Present',
@@ -155,6 +173,13 @@ const projectsData: Record<ProjectId, ProjectData> = {
 
 const projectCards = [
   {
+    id: 'entoli' as ProjectId,
+    image: assetUrl('assets/projects/previews/entoli.png'),
+    title: 'Entoli - BoC Hackathon 7.0',
+    summary: 'MCP server that checks AI-proposed invoice payments before approval',
+    tags: ['Python', 'FastAPI', 'MCP', 'PSD2'],
+  },
+  {
     id: 'stekki' as ProjectId,
     image: assetUrl('assets/projects/previews/stekki-wallet.png'),
     title: 'Stekki',
@@ -246,6 +271,12 @@ const Projects = () => {
               </div>
             </div>
           ))}
+        </div>
+
+        <div className="projects-more">
+          <a className="btn btn-outline" href="https://github.com/tsembp" target="_blank" rel="noreferrer">
+            See more on GitHub ↗
+          </a>
         </div>
       </div>
 

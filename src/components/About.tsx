@@ -116,9 +116,19 @@ const About = () => {
             <li>Open to graduate and internship roles worldwide, especially in trading, fintech and payments infrastructure; EU citizen, open to relocation.</li>
             <li>Merged contributions to Pydantic (29k+ stars) and Meta&apos;s Pyrefly type checker.</li>
             <li>
-              Won 3rd place at the Bank of Cyprus Hackathon 6.0 with my team TestoBugs.
+              Won 2nd place at the Bank of Cyprus Hackathon 7.0 (135 contestants in 50 teams) and 3rd place at Hackathon 6.0 with my team TestoBugs.
               {' '}
               <span className="achievement-sources" aria-label="Hackathon sources">
+                <a
+                  className="source-icon-btn"
+                  href="https://medium.com/the-crowdpolicy-collection-en/boc-fintech-hackathon-7-0-building-the-future-of-fintech-en-9f3271aef2c3"
+                  target="_blank"
+                  rel="noreferrer"
+                  aria-label="Read Hackathon 7.0 article on Medium"
+                  title="Read Hackathon 7.0 article on Medium"
+                >
+                  <i className="fas fa-newspaper" aria-hidden="true"></i>
+                </a>
                 <a
                   className="source-icon-btn"
                   href="https://medium.com/the-crowdpolicy-collection-en/boc-fintech-hackathon-6-0-empowering-innovation-in-the-new-era-of-fintech-7d398987713a"
