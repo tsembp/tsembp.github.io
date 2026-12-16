@@ -47,6 +47,8 @@
     gap: 2rem;
   }
 
+  .about-bio { position: static; }
+
   .skills-grid { grid-template-columns: repeat(4, 1fr); }
 
   .projects-grid { grid-template-columns: repeat(2, 1fr); }

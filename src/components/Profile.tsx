@@ -10,9 +10,9 @@ const Profile = () => {
         </h1>
         <ul className="hero-roles">
           <li className="hero-role">Co-founder @ Stekki</li>
-          <li className="hero-role">Previously @ Talos</li>
+          <li className="hero-role">Previously @ Talos &amp; Wargaming</li>
           <li className="hero-role">Final-Year CS Student @ UCY</li>
-          <li className="hero-role">Open to SWE roles in trading, fintech &amp; payments</li>
+          <li className="hero-role">Open to backend, infra, cloud &amp; SRE roles</li>
         </ul>
         <div className="hero-actions">
           <button
@@ -52,7 +52,7 @@ const Profile = () => {
 
       <div className="hero-right">
         <div className="hero-photo-wrapper">
-          <img src={assetUrl('assets/profile-pic.png')} alt="Panagiotis Tsembekis" />
+          <img src={assetUrl('assets/profile-pic.webp')} alt="Panagiotis Tsembekis" />
         </div>
       </div>
     </section>

@@ -12,11 +12,13 @@ function App() {
     <>
       <div className="bg-texture" aria-hidden="true" />
       <Navbar />
-      <Profile />
-      <About />
-      <Experience />
-      <Projects />
-      <Contact />
+      <main>
+        <Profile />
+        <About />
+        <Experience />
+        <Projects />
+        <Contact />
+      </main>
       <Footer />
       <ScrollToTop />
     </>

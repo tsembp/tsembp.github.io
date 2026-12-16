@@ -27,13 +27,13 @@ const Navbar = () => {
             <span></span>
             <span></span>
           </div>
-          <div className={`menu-links ${menuOpen ? 'open' : ''}`}>
+          <ul className={`menu-links ${menuOpen ? 'open' : ''}`}>
             <li><a href="#about" onClick={closeMenu}>About</a></li>
             <li><a href="#experience" onClick={closeMenu}>Experience</a></li>
             <li><a href="#experience" onClick={closeMenu}>Education</a></li>
             <li><a href="#projects" onClick={closeMenu}>Projects</a></li>
             <li><a href="#contact" onClick={closeMenu}>Contact</a></li>
-          </div>
+          </ul>
         </div>
       </nav>
     </>

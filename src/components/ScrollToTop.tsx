@@ -16,6 +16,7 @@ const ScrollToTop = () => {
       id="top-btn"
       className="top-btn"
       onClick={scrollToTop}
+      aria-label="Scroll to top"
       style={{ opacity: visible ? 1 : 0, pointerEvents: visible ? 'auto' : 'none' }}
     >
       <i className="fas fa-arrow-up"></i>
