@@ -9,7 +9,10 @@ const Profile = () => {
           Panagiotis<br />Tsembekis<span className="accent-dot">.</span>
         </h1>
         <ul className="hero-roles">
-          <li className="hero-role">Co-founder @ Stekki</li>
+          <li className="hero-role">
+            Building{' '}
+            <a className="cite-link" href="https://getstekki.com/" target="_blank" rel="noreferrer">Stekki</a>
+          </li>
           <li className="hero-role">Previously @ Talos &amp; Wargaming</li>
           <li className="hero-role">Final-Year CS Student @ UCY</li>
           <li className="hero-role">Open to backend, infra, cloud &amp; SRE roles</li>

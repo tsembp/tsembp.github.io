@@ -37,7 +37,7 @@ const projectsData: Record<ProjectId, ProjectData> = {
   stekki: {
     title: 'Stekki',
     date: 'Nov 2026 – Present',
-    description: 'A multi-tenant loyalty platform for Cypriot small businesses, built with Apple and Google Wallet passes. I am co-founder and engineer; a pilot is launching.',
+    description: 'A multi-tenant loyalty platform for local small businesses, built with Apple and Google Wallet passes. I am co-founder and engineer; launching in January 2027 with 10+ shortlisted businesses and 70+ more interested across Cyprus and Greece.',
     gallery: [
       assetUrl('assets/projects/gallery/stekki/1.png'),
     ],

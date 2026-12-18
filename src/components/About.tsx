@@ -114,7 +114,7 @@ const About = () => {
         <div className="about-bio">
           <ul className="about-list">
             <li>Final-year Computer Science student (GPA 8.08/10) focused on backend, distributed systems and reliable infrastructure software.</li>
-            <li>Co-founder of Stekki, a multi-tenant loyalty platform with Apple/Google Wallet passes, built in Go, PostgreSQL and Next.js.</li>
+            <li>Co-building Stekki, a multi-tenant loyalty platform with Apple/Google Wallet passes, built in Go, PostgreSQL and Next.js.</li>
             <li>Looking for graduate and internship roles in backend, infrastructure, cloud, DevOps and SRE, especially in trading, fintech and payments; EU citizen, open to relocation.</li>
             <li>Merged contributions to Pydantic (29k+ stars) and Meta&apos;s Pyrefly type checker.</li>
             <li>

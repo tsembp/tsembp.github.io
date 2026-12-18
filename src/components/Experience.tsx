@@ -5,6 +5,8 @@ import { assetUrl } from '../utils/asset'
 interface TimelineItem {
   logo: string;
   alt: string;
+  logoPadded?: boolean;
+  logoBg?: string;
   company: string;
   companyUrl?: string;
   date: string;
@@ -14,6 +16,19 @@ interface TimelineItem {
 }
 
 const workItems: TimelineItem[] = [
+  {
+    logo: assetUrl('assets/company-icons/stekki-logo.svg'),
+    alt: 'Stekki',
+    company: 'Stekki',
+    companyUrl: 'https://getstekki.com/',
+    date: 'Nov 2026 – Present',
+    role: 'Co-Founder & Software Engineer',
+    bullets: [
+      'Co-building a multi-tenant loyalty platform for local businesses (Go, PostgreSQL, Next.js) with Apple and Google Wallet passes. Launching January 2027 with 10+ shortlisted businesses and 70+ more interested across Cyprus and Greece.',
+      'Built server-verified NFC tap-to-earn on NTAG 424 DNA chips, with per-customer and per-network failure budgets so junk taps cannot lock out genuine ones.',
+      'Shipped Apple and Google Wallet pass updates with a durable retry queue, plus abuse budgets on sign-up, customer email verification and a business closure and deletion flow.',
+    ],
+  },
   {
     logo: assetUrl('assets/company-icons/talos_trading_logo.jpeg'),
     alt: 'Talos',
@@ -135,7 +150,7 @@ const Timeline = ({ items }: { items: TimelineItem[] }) => {
 
   return (
     <div className="timeline">
-      {items.map(({ logo, alt, company, companyUrl, date, role, bullets, actions }) => {
+      {items.map(({ logo, alt, logoPadded, logoBg, company, companyUrl, date, role, bullets, actions }) => {
         const itemKey = company + date;
         const canExpand = bullets.length > 1;
         const isExpanded = expandedItems.has(itemKey);
@@ -145,7 +160,10 @@ const Timeline = ({ items }: { items: TimelineItem[] }) => {
           <div className="timeline-entry" key={itemKey}>
         <div className="timeline-card">
           <div className="timeline-header">
-            <div className="timeline-logo">
+            <div
+              className={`timeline-logo${logoPadded ? ' timeline-logo-padded' : ''}`}
+              style={logoBg ? { background: logoBg } : undefined}
+            >
               <img src={logo} alt={alt} />
             </div>
             <div className="timeline-meta">

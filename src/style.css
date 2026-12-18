@@ -565,11 +565,6 @@ section:not(#profile)::before {
   align-items: start;
 }
 
-.about-bio {
-  position: sticky;
-  top: 6rem;
-}
-
 .about-bio h3 {
   font-family: var(--font-mono);
   font-size: 0.75rem;
@@ -916,6 +911,11 @@ section:not(#profile)::before {
   width: 100%;
   height: 100%;
   object-fit: cover;
+}
+
+.timeline-logo-padded img {
+  padding: 4px;
+  object-fit: contain;
 }
 
 .timeline-meta { flex: 1; }
