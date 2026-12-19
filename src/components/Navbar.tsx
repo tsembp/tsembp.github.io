@@ -9,7 +9,7 @@ const Navbar = () => {
   return (
     <>
       <nav id="desktop-nav">
-        <div className="logo">Panagiotis Tsembekis</div>
+        <div className="logo">Panagiotis Tsempekis</div>
         <ul className="nav-links">
           <li><a href="#about">About</a></li>
           <li><a href="#experience">Experience</a></li>
@@ -20,7 +20,7 @@ const Navbar = () => {
       </nav>
 
       <nav id="hamburger-nav">
-        <div className="logo">Panagiotis Tsembekis</div>
+        <div className="logo">Panagiotis Tsempekis</div>
         <div className="hamburger-menu">
           <div className={`hamburger-icon ${menuOpen ? 'open' : ''}`} onClick={toggleMenu}>
             <span></span>

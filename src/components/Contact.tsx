@@ -23,7 +23,7 @@ const Contact = () => {
           <a className="contact-link" href="https://www.linkedin.com/in/panagiotis-tsembekis/" target="_blank" rel="noreferrer">
             <FaLinkedin aria-hidden="true" /> LinkedIn
           </a>
-          <a className="btn btn-outline" href={assetUrl('assets/Panagiotis_Tsembekis_CV.pdf')} target="_blank" rel="noreferrer">
+          <a className="btn btn-outline" href={assetUrl('assets/Panagiotis_Tsempekis_CV.pdf')} target="_blank" rel="noreferrer">
             Download CV
           </a>
         </div>

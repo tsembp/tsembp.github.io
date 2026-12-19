@@ -1,7 +1,7 @@
 const Footer = () => {
   return (
     <footer>
-      <p>Developed by Panagiotis Tsembekis | &#169; All Rights Reserved.</p>
+      <p>Developed by Panagiotis Tsempekis | &#169; All Rights Reserved.</p>
     </footer>
   );
 };

@@ -6,7 +6,7 @@ const Profile = () => {
       <div className="hero-left">
         <p className="hero-greeting">hello, world</p>
         <h1 className="hero-name">
-          Panagiotis<br />Tsembekis<span className="accent-dot">.</span>
+          Panagiotis<br />Tsempekis<span className="accent-dot">.</span>
         </h1>
         <ul className="hero-roles">
           <li className="hero-role">
@@ -20,7 +20,7 @@ const Profile = () => {
         <div className="hero-actions">
           <button
             className="btn btn-primary"
-            onClick={() => window.open(assetUrl('assets/Panagiotis_Tsembekis_CV.pdf'))}
+            onClick={() => window.open(assetUrl('assets/Panagiotis_Tsempekis_CV.pdf'))}
           >
             Download CV
           </button>
@@ -55,7 +55,7 @@ const Profile = () => {
 
       <div className="hero-right">
         <div className="hero-photo-wrapper">
-          <img src={assetUrl('assets/profile-pic.webp')} alt="Panagiotis Tsembekis" />
+          <img src={assetUrl('assets/profile-pic.webp')} alt="Panagiotis Tsempekis" />
         </div>
       </div>
     </section>
